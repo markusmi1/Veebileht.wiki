@@ -1,0 +1,1 @@
+Tegime ühe pealehe ja kahe vahelehega veebilehe. Olemas on üks üldine CSS fail, kus on navigatsiooniriba ja footer, ning lisaks on eraldi CSS igal lehel. Teisel lehel JS + PHP fail ja ülejäänud kahel lehel on üks JS fail. 
